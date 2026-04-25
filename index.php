@@ -22,3 +22,13 @@ $students = $stmt->fetchAll();
     </tr>
     <?php endforeach; ?>
 </table>
+
+<button onclick="deleteItem(1)">Delete</button>
+
+<script>
+function deleteItem(id) {
+    if (confirm("Delete this item?")) {
+        window.location.href = "delete.php?id=" + id;
+    }
+}
+</script> 
